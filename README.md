@@ -1,6 +1,6 @@
 # cisc121final
 
-## My-photo-editor
+## pong
 
 # contributor: Katherine Ottevanger
 
