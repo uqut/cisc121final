@@ -1,20 +1,34 @@
 # cisc121final
 
-#contributor : Katherine Ottevanger
+## My-photo-editor
 
-#test the application
+# contributor: Katherine Ottevanger
 
+# Test the application
+[My Photo editor](https://github.com/turna1/CISC121_W26)
 
-#click to watch the demo
+# Click to watch the Demo
 
+https://github.com/user-attachments/assets/8c5d31ab-7a3b-43f0-b741-efc5f675e67a
 
-#features
-feature 1
+# Features
 
-feature 2
+- Feature-1
+  <img width="1000" height="600" alt="interface" src="https://github.com/user-attachments/assets/b02cbfa6-a2a2-472a-ab8a-7034dbcafff9" />
 
-#how to run
+-Feature-2
+briefly explain the feature
 
-#what ive learnd
+#  How to run this application
 
-#future improvements
+* Step-1
+* Step-2
+  # Learnings
+
+  Test cases
+
+  #Win
+  
+# Future Improvement
+
+# Acknowldegments
