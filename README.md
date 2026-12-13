@@ -3,7 +3,7 @@
 # Contributor: Katherine Ottevanger
 
 # Test the application
-[Pong](https://github.com/turna1/CISC121_W26)
+[Pong]([https://github.com/turna1/CISC121_W26](https://github.com/uqut/cisc121final/releases/tag/v1))
 
 # Click to watch the Demo
 
@@ -31,9 +31,9 @@ https://github.com/user-attachments/assets/e088611b-b1fc-4141-b5b4-7b52384f0df5
   
 #  How to run this application
 * Step-1
-  Download the files in the "final" folder from Github.
+  Download the zip file from Github.
 * Step-2
-  Run the file named "final.py".
+  Extract and run the file named "final.py".
 * Step-3
   Left-click the Leaderboard to view the leaderboard, or Start to begin the game.
 * Step-4
