@@ -3,7 +3,7 @@
 # Contributor: Katherine Ottevanger
 
 # Test the application
-[Pong](https://github.com/turna1/CISC121_W26](https://github.com/uqut/cisc121final/releases/tag/v1))
+[Pong](https://github.com/uqut/cisc121final/releases/tag/v1)
 
 # Click to watch the Demo
 
